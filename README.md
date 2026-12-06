@@ -8,7 +8,7 @@
 [![VLANeXt Family Paper](https://img.shields.io/badge/VLANeXt_Family-2602.18532-b31b1b.svg)](https://arxiv.org/abs/2602.18532)
 [![Project Page](https://img.shields.io/badge/Project-Page-green)](https://dravenalg.github.io/projects/VLANeXt/)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/DravenALG/VLANeXt)
-[![Awesome VLA & WAM](https://img.shields.io/badge/GitHub-AwesomeVLA&WAM-black)](https://github.com/DravenALG/awesome-vla-wam)
+[![Awesome RUA, VLA & WAM](https://img.shields.io/badge/GitHub-Awesome%20RUA%2C%20VLA%20%26%20WAM-black)](https://github.com/DravenALG/awesome-rua-vla-wam)
 
 **A simple and research-oriented codebase for studying Vision-Language-Action models.** This repository provides the official implementation of two connected works:
 
